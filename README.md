@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am a ECE student
+I am an ECE student
 
 
 ## 🌐 Socials:
